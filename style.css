@@ -1,0 +1,159 @@
+/* Reset and base styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background: linear-gradient(to bottom right, #fdfbfb, #ebedee);
+  color: #333;
+  padding: 20px;
+}
+
+/* Hero section */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: radial-gradient(circle, #f3f3f3, #dcdcdc);
+  padding: 40px 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.bio-image img {
+  border-radius: 50%;
+  border: 5px solid #666;
+  transition: transform 0.3s ease;
+}
+.bio-image img:hover {
+  transform: scale(1.05);
+}
+
+.bio-text {
+  max-width: 600px;
+  margin-left: 40px;
+}
+
+.bio-text h1 {
+  font-size: 28px;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.bio-text p1, p2 {
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* Section headers */
+h2, h3, h4 {
+  color: #2980b9;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+/* Skills and Achievements */
+ol, ul {
+  margin-left: 20px;
+  padding-left: 10px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* Social links */
+.social-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+}
+
+.social-icons a span {
+  margin-left: 8px;
+}
+
+.facebook { background: #3b5998; }
+.twitter { background: #1da1f2; }
+.linkedin { background: #0077b5; }
+.instagram { background: #e1306c; }
+.youtube { background: #ff0000; }
+.github {
+  background: #333;
+}
+
+.social-icons a:hover {
+  transform: scale(1.05);
+}
+
+/* Button */
+.btn-download {
+  display: inline-block;
+  margin-top: 20px;
+  background: #16a085;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn-download:hover {
+  background: #12876d;
+}
+
+/* Contact form */
+form {
+  margin-top: 20px;
+  background: #f2f2f2;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+button[type="submit"] {
+  margin-top: 10px;
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background: #217dbb;
+}
